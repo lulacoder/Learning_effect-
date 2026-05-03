@@ -1,6 +1,7 @@
 node_modules/
 dist/
 effect-source/
+svelte-source/
 
 # Local environment files
 .env

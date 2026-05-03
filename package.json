@@ -4,12 +4,12 @@
   "description": "",
   "main": "dist/index.html",
   "scripts": {
-    "build": "tsc --noEmit && vite build",
+    "build": "svelte-check --tsconfig ./tsconfig.json && vite build",
     "dev": "vite",
     "preview": "vite preview",
     "source:effect": "opensrc path effect",
     "source:effect:repo": "opensrc path Effect-TS/effect",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "svelte-check --tsconfig ./tsconfig.json"
   },
   "keywords": [],
   "author": "",
@@ -17,16 +17,13 @@
   "type": "module",
   "dependencies": {
     "effect": "^3.21.2",
-    "lucide-react": "^1.14.0",
-    "react": "^19.2.5",
-    "react-dom": "^19.2.5"
+    "svelte": "^5.55.5"
   },
   "devDependencies": {
     "@types/node": "^25.6.0",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.1",
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
     "opensrc": "^0.7.2",
+    "svelte-check": "^4.4.7",
     "tsx": "^4.21.0",
     "typescript": "^6.0.3",
     "vite": "^8.0.10"

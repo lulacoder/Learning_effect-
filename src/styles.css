@@ -22,6 +22,10 @@ button {
   font: inherit;
 }
 
+svg {
+  display: block;
+}
+
 .app-shell {
   min-height: 100vh;
   padding: 32px;
@@ -78,6 +82,20 @@ h1 {
   border: 0;
   border-radius: 8px;
   box-shadow: 5px 5px 0 #d74d2a;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.icon-button:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 3px 3px 0 #d74d2a;
+}
+
+.icon-button svg,
+.status-panel svg {
+  width: 20px;
+  height: 20px;
 }
 
 .metrics {
@@ -198,6 +216,17 @@ h1 {
 
 .todo.done {
   background: #e7f1df;
+}
+
+.todo-icon {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  color: #20201d;
+}
+
+.todo.done .todo-icon {
+  color: #356a4c;
 }
 
 .todo strong {
