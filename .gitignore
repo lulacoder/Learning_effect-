@@ -1,5 +1,6 @@
 node_modules/
 dist/
+effect-source/
 
 # Local environment files
 .env

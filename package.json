@@ -8,6 +8,7 @@
     "dev": "vite",
     "preview": "vite preview",
     "source:effect": "opensrc path effect",
+    "source:effect:repo": "opensrc path Effect-TS/effect",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [],
